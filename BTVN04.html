@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SESSION03_BTVN04</title>
+</head>
+<body>
+    <form action="#" method="POST">
+        <label for="name">Họ và tên:</label>
+        <input id="name" type="text" name="name">
+        <br>
+        <label for="dateofbirth">Ngày sinh:</label>
+        <input id="dateofbirth" type="date" name="dateofbirth">
+        <br>
+        <label>Giới tính:</label>
+        <label><input type="radio" name="gender" value="male"> Nam</label>
+        <label><input type="radio" name="gender" value="female"> Nữ</label>
+        <br>
+        <label for="citizennumber">Số căn cước công dân:</label>
+        <input id="citizennumber" type="number" name="citizennumber">
+        <br>
+        <label for="dateissuance">Ngày cấp:</label>
+        <input id="dateissuance" type="date" name="dateissuance">
+        <br>
+        <label for="placeissuance">Nơi cấp:</label>
+        <input id="placeissuance" type="text" name="placeissuance">
+        <br>
+        <label for="phone">Số điện thoại:</label>
+        <input id="phone" type="tel" name="phone">
+        <br>
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email">
+        <br>
+        <label>Địa chỉ thường trú:</label>
+        <textarea rows="2" cols="30"></textarea>
+        <br>
+        <label>Địa chỉ tạm trú:</label>
+        <textarea rows="2" cols="30"></textarea>
+        <br>
+        <label>Loại căn cước công dân:</label>
+        <label><input type="radio" name="type" value="new"> Căn cước công dân mới</label>
+        <label><input type="radio" name="type" value="old"> Căn cước công dân cũ</label>
+        <br>
+        <label for="ethnic">Dân tộc:</label>
+        <input id="ethnic" type="text" name="ethnic">
+        <br>
+        <label for="religion">Tôn giáo:</label>
+        <input id="religion" type="text" name="religion">
+        <br>
+        <label>Quốc tịch:</label>
+        <input type="text" name="nationality" value="Việt Nam" readonly>
+        <br>
+        <label for="parentsname">Họ tên cha/mẹ:</label>
+        <input id="parentsname" type="text" name="parentsname">
+        <br>
+        <label for="parentscitizennumber">Số CMND/CCCD của cha/mẹ:</label>
+        <input id="parentscitizennumber" type="number" name="parentscitizennumber">
+        <br>
+        <label>Tỉnh/Thành phố:</label>
+        <select name="provincecity">
+            <option value="select">Chọn Tỉnh/Thành phố</option>
+        </select>
+        <br>
+        <button>Gửi thông tin</button>
+    </form>
+</body>
+</html>

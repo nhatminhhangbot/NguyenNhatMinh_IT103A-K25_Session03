@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SESSION03_BTVN06</title>
+</head>
+<body>
+    <form action="#" method="POST">
+        <label for="name">Họ và tên:</label>
+        <input id="name" type="text" name="name">
+        <br>
+        <label for="dateofbirth">Ngày sinh:</label>
+        <input id="dateofbirth" type="date" name="dateofbirth">
+        <br>
+        <label>Giới tính:</label>
+        <label><input type="radio" name="gender" value="male"> Nam</label>
+        <label><input type="radio" name="gender" value="female"> Nữ</label>
+        <br>
+        <label for="phone">Số điện thoại:</label>
+        <input id="phone" type="tel" name="phone">
+        <br>
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email">
+        <br>
+        <label for="companyname">Tên công ty:</label>
+        <input id="companyname" type="text" name="companyname">
+        <br>
+        <label>Vai trò trong công ty:</label>
+        <select name="role">
+            <option value="ceo">Giám đốc điều hành (CEO)</option>
+            <option value="staff">Nhân viên</option>
+        </select>
+        <br>
+        <label>Quy mô công ty:</label>
+        <select name="scale">
+            <option value="small">Doanh nghiệp nhỏ</option>
+            <option value="fit">Doanh nghiệp vừa</option>
+            <option value="large">Doanh nghiệp lớn</option>
+        </select>
+        <br>
+        <label for="companyindustry">Ngành nghề công ty:</label>
+        <input id="companyindustry" type="text" name="companyindustry">
+        <br>
+        <label>Lý do tham gia câu lạc bộ:</label>
+        <textarea rows="2" cols="30"></textarea>
+        <br>
+        <label>Kinh nghiệm lãnh đạo:</label>
+        <textarea rows="2" cols="30"></textarea>
+        <br>
+        <label>Mục tiêu khi tham gia câu lạc bộ:</label>
+        <textarea rows="2" cols="30"></textarea>
+        <br>
+        <label>Chương trình sự kiện mong muốn tham gia:</label>
+        <input type="checkbox" name="wantparticipate" value="networking">
+        <label>Networking</label>
+        <input type="checkbox" name="wantparticipate" value="workshops">
+        <label>Workshops</label>
+        <input type="checkbox" name="wantparticipate" value="seminar">
+        <label>Hội thảo</label>
+        <br>
+        <label>Đăng ký nhận bản tin:</label>
+        <input type="checkbox" name="enroll" value="yes">
+        <label>Có</label>
+        <br>
+        <button>Đăng ký hội viên</button>
+    </form>
+</body>
+</html>

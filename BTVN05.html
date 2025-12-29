@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SESSION03_BTVN05</title>
+</head>
+<body>
+    <form action="#" method="POST">
+        <label for="name">Họ và tên:</label>
+        <input id="name" type="text" name="name">
+        <br>
+        <label for="dateofbirth">Ngày sinh:</label>
+        <input id="dateofbirth" type="date" name="dateofbirth">
+        <br>
+        <label>Giới tính:</label>
+        <label><input type="radio" name="gender" value="male"> Nam</label>
+        <label><input type="radio" name="gender" value="female"> Nữ</label>
+        <br>
+        <label for="phone">Số điện thoại:</label>
+        <input id="phone" type="tel" name="phone">
+        <br>
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email">
+        <br>
+        <label>Địa chỉ:</label>
+        <textarea rows="2" cols="30"></textarea>
+        <br>
+        <label>Vai trò trong nhóm:</label>
+        <select name="role">
+            <option value="member">Thành viên</option>
+            <option value="leader">Trưởng nhóm</option>
+        </select>
+        <br>
+        <label for="hobbies">Sở thích:</label>
+        <input id="hobbies" type="text" name="hobbies">
+        <br>
+        <label>Kỹ năng:</label>
+        <textarea rows="2" cols="30"></textarea>
+        <br>
+        <label>Thời gian rảnh:</label>
+        <input type="checkbox" name="freetime" value="morning">
+        <label>Sáng</label>
+        <input type="checkbox" name="freetime" value="afternoon">
+        <label>Chiều</label>
+        <input type="checkbox" name="freetime" value="evening">
+        <label>Tối</label>
+        <br>
+        <label>Lý do tham gia nhóm:</label>
+        <textarea rows="2" cols="30"></textarea>
+        <br>
+        <label>Màu yêu thích:</label>
+        <input type="color" name="favoritecolor">
+        <br>
+        <label>Đăng ký nhận bản tin:</label>
+        <input type="checkbox" name="enroll" value="yes">
+        <label>Có</label>
+        <br>
+        <label>Nhận thông báo qua email:</label>
+        <label><input type="radio" name="receiveviaemail" value="email"> Email</label>
+        <label><input type="radio" name="receiveviaemail" value="sms"> SMS</label>
+        <br>
+        <button>Đăng ký thành viên</button>
+    </form>
+</body>
+</html>
